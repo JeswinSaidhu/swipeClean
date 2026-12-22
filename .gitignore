@@ -1,0 +1,19 @@
+# Gradle & Kotlin build artifacts
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+
+# Local environment config (contains machine-specific SDK path)
+local.properties
+
+# IDE & OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Keep attached APK in releases/
+!releases/
+!releases/*.apk

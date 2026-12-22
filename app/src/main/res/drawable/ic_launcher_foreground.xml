@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Back card (tilted slightly left, subtle frosted glass slate) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="56"
+        android:rotation="-9"
+        android:translateX="-5"
+        android:translateY="2">
+        <path
+            android:pathData="M34,30h34c4.4,0 8,3.6 8,8v36c0,4.4 -3.6,8 -8,8H34c-4.4,0 -8,-3.6 -8,-8V38C26,33.6 29.6,30 34,30z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="26"
+                    android:startY="30"
+                    android:endX="76"
+                    android:endY="82"
+                    android:type="linear">
+                    <item android:color="#66475569" android:offset="0.0" />
+                    <item android:color="#33334155" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- Subtle top highlight rim -->
+        <path
+            android:pathData="M34,30.7h34c4,0 7.3,3.3 7.3,7.3v36c0,4 -3.3,7.3 -7.3,7.3H34c-4,0 -7.3,-3.3 -7.3,-7.3V38C26.7,34 30,30.7 34,30.7z"
+            android:strokeWidth="1.2"
+            android:strokeColor="#33FFFFFF" />
+    </group>
+
+    <!-- Subtle drop shadow behind front card -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="5"
+        android:translateX="3"
+        android:translateY="3">
+        <path
+            android:fillColor="#44000000"
+            android:pathData="M36,28h35c4.4,0 8,3.6 8,8v37c0,4.4 -3.6,8 -8,8H36c-4.4,0 -8,-3.6 -8,-8V36C28,31.6 31.6,28 36,28z" />
+    </group>
+
+    <!-- Front card (clean elevated Apple/Google pearl-white card tilted slightly right) -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="5"
+        android:translateX="3"
+        android:translateY="0">
+        <path
+            android:pathData="M36,27h35c4.4,0 8,3.6 8,8v37c0,4.4 -3.6,8 -8,8H36c-4.4,0 -8,-3.6 -8,-8V35C28,30.6 31.6,27 36,27z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="28"
+                    android:startY="27"
+                    android:endX="79"
+                    android:endY="80"
+                    android:type="linear">
+                    <item android:color="#FFFFFF" android:offset="0.0" />
+                    <item android:color="#F1F5F9" android:offset="0.65" />
+                    <item android:color="#E2E8F0" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Sculpted emerald-to-sky circular emblem centered inside card -->
+        <path
+            android:pathData="M53.5,38a15.5,15.5 0,1 1,0 31a15.5,15.5 0,1 1,0 -31z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:startX="38"
+                    android:startY="38"
+                    android:endX="69"
+                    android:endY="69"
+                    android:type="linear">
+                    <item android:color="#10B981" android:offset="0.0" />
+                    <item android:color="#06B6D4" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+
+        <!-- Clean rounded-cap checkmark glyph -->
+        <path
+            android:pathData="M46.5,53.8 L51.4,58.7 L61.2,48.6"
+            android:strokeWidth="3.6"
+            android:strokeColor="#FFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+
+        <!-- Crisp 4-point clean sparkle accent in upper-right corner -->
+        <path
+            android:fillColor="#0EA5E9"
+            android:pathData="M71,32 L72.1,35.4 L75.5,36.5 L72.1,37.6 L71,41 L69.9,37.6 L66.5,36.5 L69.9,35.4 Z" />
+    </group>
+</vector>

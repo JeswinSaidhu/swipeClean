@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Monochrome silhouette for Android 14-16 / One UI Themed Icons -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:rotation="5"
+        android:translateX="2">
+        <path
+            android:fillColor="#000000"
+            android:fillType="evenOdd"
+            android:pathData="M36,27h35c4.4,0 8,3.6 8,8v37c0,4.4 -3.6,8 -8,8H36c-4.4,0 -8,-3.6 -8,-8V35C28,30.6 31.6,27 36,27z M45.2,54.8l5.6,5.6c0.8,0.8 2.1,0.8 2.9,0l10.6,-10.8c0.8,-0.8 0.8,-2.1 0,-2.9 -0.8,-0.8 -2.1,-0.8 -2.9,0l-9.2,9.3 -4.1,-4.1c-0.8,-0.8 -2.1,-0.8 -2.9,0 -0.8,0.8 -0.8,2.1 0,2.9z" />
+    </group>
+</vector>
